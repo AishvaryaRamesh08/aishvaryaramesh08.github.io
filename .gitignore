@@ -1,25 +1,13 @@
-# Dependencies
-node_modules/
-
-# Build output
-dist/
-dist-ssr/
-
-# Owner-maintained denylist of real employer system names (never commit)
-.denylist
-
-# Lighthouse CI output
-.lighthouseci/
-lighthouse-reports/
-lhci_reports/
-
-# Test and coverage output
-coverage/
-playwright-report/
-test-results/
-
-# Local env and editor files
-.env.local
-.env.*.local
-*.log
+# macOS and editor files
 .DS_Store
+.vscode/
+
+# Local tools and notes, not part of the site
+.claude/
+.impeccable/
+.playwright-mcp/
+PRODUCT.md
+
+# Screen recordings
+*.mp4
+*.mov

@@ -4,19 +4,25 @@ My portfolio: **https://aishvaryaramesh08.github.io/**
 
 Every dot on the page is a record. 6,000 dots draw my name, pack into a database, and then redraw themselves as each section while you scroll: Texas A&M, Wells Fargo, projects, skills, certifications and contact. One swipe moves one section.
 
-## How it is built
+## What's in the repo
 
-- **[`site/index.html`](site/index.html)** is the whole page: HTML, CSS and a canvas script in one file, with no framework. The dots are drawn by sampling text and logo images into a grid of points and easing each point between shapes as you scroll.
-- **[`scripts/use-static-site.ts`](scripts/use-static-site.ts)** is the last build step. It copies `site/index.html` over the built home page, so the deploy publishes it.
-- **`public/`** holds the files served beside the page: the resume PDF, project screenshots and the favicon.
-- The React app under `src/` is the earlier version of the site. It still builds and its tests still run, but it is no longer the page visitors see.
+```
+site/
+  index.html          the whole page: HTML, CSS and the canvas script, no framework
+  404.html            page shown for broken links
+  favicon.svg
+  projects/           project screenshots used on the cards and case studies
+  resume/             the resume PDF behind "Download resume"
+.github/workflows/
+  deploy.yml          publishes site/ to GitHub Pages on every push to main
+```
+
+The dots are drawn by sampling text and logo images into a grid of points and easing each point between shapes as you scroll.
 
 ## Editing and publishing
 
-1. Edit `site/index.html`.
-2. Run the checks and build: `npm run check && npm run build`.
-3. Push to `main`. The GitHub Actions workflow in `.github/workflows/deploy.yml` runs the checks, builds the site and publishes it to GitHub Pages.
+1. Edit the files in `site/`.
+2. Preview locally: `python3 -m http.server 8000 --directory site`, then open http://localhost:8000.
+3. Push to `main`. The workflow publishes `site/` to GitHub Pages; there is no build step.
 
-Requires Node 24 (see `.nvmrc`).
-
-Designed and built with Claude and Kiro.
+Designed and built with Claude.

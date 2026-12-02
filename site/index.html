@@ -413,7 +413,7 @@ button.card:hover{border-color:var(--accent)}
           <p>Stock charts with indicators and candlestick patterns marked on the chart. Rebuilt with AI and running as a live website.</p>
           <div class="chips"><span>Plotly</span><span>Dash</span><span>Random Forest</span><span>Claude</span></div>
           <div class="links"><button class="more" type="button">Case study →</button><a href="https://stockmarketview.aishvaryaramesh.workers.dev/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
-        <article class="card proj" data-case="giga"><img src="/projects/gigavolt.webp" alt="Hybrid RAG for Enterprise Data: a question answered with sources from three databases" loading="lazy">
+        <article class="card proj" data-case="rag"><img src="/projects/hybrid-rag.webp" alt="Hybrid RAG for Enterprise Data: a question answered with sources from three databases" loading="lazy">
           <div class="pb"><header><h3>Hybrid RAG for Enterprise Data<small>Project Gigavolt · Fall 2026 · AWS</small></h3><span class="num">100%<small>of statements traced to a source</small></span></header>
           <p>Ask in plain English; get one answer drawn from SQL records, PDF manuals and sensor telemetry, with a source behind every statement.</p>
           <div class="chips"><span>Gemini</span><span>MariaDB</span><span>ChromaDB</span><span>MongoDB</span><span>AWS</span></div>
@@ -495,8 +495,8 @@ button.card:hover{border-color:var(--accent)}
 <script>
 (function(){
   var CASES={
-    giga:{tag:'Advanced Data Management · Fall 2026 · AWS',title:'Hybrid RAG for Enterprise Data',
-      img:'/projects/gigavolt-architecture.webp',alt:'Architecture: three sources feed an automated pipeline into MariaDB, ChromaDB and MongoDB, then a hybrid retriever, Gemini and a verifier',
+    rag:{tag:'Advanced Data Management · Fall 2026 · AWS',title:'Hybrid RAG for Enterprise Data',
+      img:'/projects/hybrid-rag-architecture.webp',alt:'Architecture: three sources feed an automated pipeline into MariaDB, ChromaDB and MongoDB, then a hybrid retriever, Gemini and a verifier',
       nums:[['100%','of statements traced to a source'],['0.93 s','median answer time'],['3','databases searched in parallel'],['3×','faster retrieval after tuning']],
       rows:[['Problem','Battery knowledge lived in 3 places: ERP records, 25 technical PDFs and IoT telemetry. No single question could reach all of it.'],
         ['What I built','A hybrid RAG system on AWS. Each question is routed to MariaDB, ChromaDB and MongoDB in parallel, and Gemini answers from the evidence with citations. I cleansed messy ERP data into 3NF tables, built a stored procedure that produces the RAG text, embedded the documents into an HNSW vector index and loaded telemetry into an indexed document store.'],
