@@ -303,6 +303,12 @@ button.card:hover{border-color:var(--accent)}
   .cards.sub .cert{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:.55em;justify-items:start}
   .cards.sub .cert .img{justify-self:stretch}
   .cards.sub .links{align-self:end}
+  .cards.sub .chips{align-self:start;align-items:flex-start}
+  /* Four projects in a row: a lighter figure so the title keeps the room. */
+  .cards.c4 .proj header{gap:10px}
+  .cards.c4 .proj .num{font-size:1.6em}
+  .cards.c4 .proj .num small{font-size:.42em;max-width:7.5em}
+  .cards.c4 .proj h3{font-size:1.12em}
 }
 </style>
 
@@ -407,8 +413,8 @@ button.card:hover{border-color:var(--accent)}
     <section class="panel top" id="projects" data-k="4" style="--accent:var(--t-proj);top:27%">
       <h2 class="sr">Projects</h2>
       <p class="q">SELECT title, stack FROM projects <i>ORDER BY date DESC;</i></p>
-      <div class="cards c3 sub">
-        <article class="card proj" data-case="stock"><img src="/projects/stockmarketview.webp" alt="StockMarketView: a live candlestick chart with moving averages and pattern markers" loading="lazy">
+      <div class="cards c4 sub">
+        <article class="card proj" data-case="stock"><img src="/projects/stockmarketview.webp" alt="StockMarketView: an hourly NVIDIA candlestick chart with a 20-period moving average, engulfing patterns marked, and an AI summary of the chart" loading="lazy">
           <div class="pb"><header><h3>StockMarketView<small>Stock charts · v1 by hand, 2021 · v2 in 2026</small></h3><span class="num">v2<small>rebuilt with AI, live</small></span></header>
           <p>Stock charts with indicators and candlestick patterns marked on the chart. Rebuilt with AI and running as a live website.</p>
           <div class="chips"><span>Plotly</span><span>Dash</span><span>Random Forest</span><span>Claude</span></div>
@@ -423,6 +429,11 @@ button.card:hover{border-color:var(--accent)}
           <p>Turns Texas A&amp;M AgriLife research into county- and crop-specific guidance for farmers, with audio and Spanish.</p>
           <div class="chips"><span>NotebookLM</span><span>AI Studio</span><span>Opal</span><span>Whisk</span></div>
           <div class="links"><button class="more" type="button">Case study →</button><a href="https://aishvaryaramesh08.github.io/AgriLife-Project/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
+        <article class="card proj" data-case="flags"><img src="/projects/fun-with-flags.webp" alt="Fun with Flags: Moonpie, a paper cut-out mascot, waving beside the player's title card, the 60-second Blitz button and four game modes" loading="lazy">
+          <div class="pb"><header><h3>Fun with Flags<small>Persona-led game · Nov 2026</small></h3><span class="num">150+<small>lines in one persona's voice</small></span></header>
+          <p>A flag quiz coached by Moonpie, a mascot built from a character bible. He reacts to your exact mistake, holds grudges and never gives a compliment.</p>
+          <div class="chips"><span>React</span><span>TypeScript</span><span>PWA</span><span>Capacitor</span></div>
+          <div class="links"><button class="more" type="button">Case study →</button><a href="https://aishvaryaramesh08.github.io/fun-with-flags/" target="_blank" rel="noopener">Play ↗</a></div></div></article>
       </div>
     </section>
 
@@ -512,8 +523,18 @@ button.card:hover{border-color:var(--accent)}
         ['How','Google NotebookLM, Opal, Whisk and AI Studio, with specialist review of the guidance.']],
       flow:['AgriLife research','Grounded AI','Plain-language guidance','County + crop','Audio · Spanish'],
       stack:['NotebookLM','AI Studio','Opal','Whisk'],links:[['Live site ↗','https://aishvaryaramesh08.github.io/AgriLife-Project/'],['GitHub ↗','https://github.com/AishvaryaRamesh08/AgriLife-Project']]},
+    flags:{tag:'Persona-led game · Nov 2026',title:'Fun with Flags: a quiz game with a persona',
+      img:'/projects/fun-with-flags.webp',alt:'The home screen: Moonpie waving beside the player\u2019s title card, the 60-second Blitz button and four game modes',
+      nums:[['150+','hand-written lines in Moonpie\u2019s voice'],['195','countries: flags and capitals'],['3,000','random country pairs tested against the jokes']],
+      rows:[['Problem','Quiz apps say \u201cCorrect!\u201d or \u201cTry again\u201d. Feedback that generic is easy to ignore, so the flag doesn\u2019t stick.'],
+        ['The persona','I wrote a character bible before any jokes: Moonpie is pedantic, deadpan and never gives a compliment. Research on mascot humour gave five rules: be specific, hold grudges, escalate, allow one rare moment of sincerity, and never repeat a line back to back.'],
+        ['How he decides','A small decision tree picks each line from what you did. Pick a look-alike flag and he names its twin; miss a flag again and he counts; pick the wrong capital and he says whose it was. The rest get a distance joke calculated from the two countries\u2019 coordinates.'],
+        ['Tested like code','Unit tests keep every line under 140 characters, push 3,000 random country pairs through the templates, and check that the one sincere line fires at exactly 10 in a row.'],
+        ['The game','Seven ways to play, from Guess the Country to a 60-second Blitz, with spaced repetition, four themes and offline play. Android and iPhone apps are built from the same code.']],
+      flow:['Your answer','Context check','Decision tree','Moonpie\u2019s line','Grudge saved'],
+      stack:['React','TypeScript','Vite','Tailwind CSS','PWA','Capacitor','Vitest','Playwright'],links:[['Play ↗','https://aishvaryaramesh08.github.io/fun-with-flags/'],['GitHub ↗','https://github.com/AishvaryaRamesh08/fun-with-flags']]},
     stock:{tag:'v1 2021 – 22 · v2 2026',title:'StockMarketView: stock analysis, rebuilt with AI',
-      img:'/projects/stockmarketview.webp',alt:'StockMarketView v2 showing a candlestick chart with moving averages and engulfing patterns marked',
+      img:'/projects/stockmarketview.webp',alt:'StockMarketView v2: an hourly NVIDIA chart with a moving average and engulfing patterns marked, beside the Ask AI panel explaining the chart',
       nums:[['Live','v2 website, rebuilt with AI'],['97.36%','v1 classifier accuracy on engulfing patterns'],['30 s','chart refresh while the market is open']],
       rows:[['v1, by hand','An interactive Python platform in Plotly and Dash for real-time and historical data and candlestick patterns, a Random Forest classifier for bullish and bearish engulfing patterns, and a Rasa assistant that fetches charts from a voice or text request.'],
         ['v2, with AI','A revamped version built with Claude Opus and Fable, running as a live website. Stock charts with indicators, candlestick patterns marked on the chart, a plain-English summary, watchlists, and a daily scan of NIFTY 500 and S&P 500 stocks for patterns.'],
