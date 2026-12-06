@@ -11,3 +11,6 @@ PRODUCT.md
 # Screen recordings
 *.mp4
 *.mov
+
+# Project anchor for agents (local only)
+PROJECT_ANCHOR.md
