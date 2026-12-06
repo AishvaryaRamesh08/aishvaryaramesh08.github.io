@@ -156,7 +156,7 @@ button.card{cursor:pointer}
 button.card:hover{border-color:var(--accent)}
 .proj{padding:0;gap:0;overflow:hidden;cursor:pointer}
 .proj:hover{border-color:var(--accent)}
-.links button.more{font:inherit;background:none;border:0;border-bottom:1px solid currentColor;padding:0;cursor:pointer}
+.proj:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .proj img{display:block;width:100%;aspect-ratio:16/8.6;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line);transition:transform .5s ease}
 .proj:hover img{transform:scale(1.035)}
 .pb{display:flex;flex-direction:column;gap:.55em;padding:1em 1.2em 1.1em;flex:1}
@@ -171,7 +171,7 @@ button.card:hover{border-color:var(--accent)}
 .chips span{border:1px solid var(--line);border-radius:4px;padding:.1em .5em}
 .tag{display:inline-block;align-self:flex-start;font-size:.74em;padding:.2em .8em;border-radius:99px;background:var(--accent);color:var(--ink);font-weight:500;letter-spacing:.01em;white-space:nowrap}
 .links{display:flex;gap:1.1em;font-weight:500;font-size:.84em;margin-top:auto;padding-top:.2em;align-items:center}
-.links a,.links .more{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+.links a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
 .cert{align-items:flex-start}
 .cert .img{width:100%;height:7.5em;border-radius:8px;display:grid;place-items:center;background:var(--ink)}
 .cert .img img{height:6.2em;width:auto;max-width:90%;object-fit:contain}
@@ -248,7 +248,7 @@ button.card:hover{border-color:var(--accent)}
   .nav button,.nav .navres{min-height:44px;padding:0 14px;font-size:15px;text-align:left;border-radius:10px;margin:0;display:flex;align-items:center}
   .nav .navres{margin-top:6px;border-color:var(--line)}
   /* Tap targets of at least 44px */
-  .links a,.links button.more{display:inline-flex;align-items:center;min-height:44px}
+  .links a{display:inline-flex;align-items:center;min-height:44px;border-bottom:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
   .copy{min-height:40px;padding:0 14px;font-size:13px}
   .btn{min-height:44px}
   .tlink{display:inline-flex;align-items:center;min-height:44px}
@@ -414,26 +414,26 @@ button.card:hover{border-color:var(--accent)}
       <h2 class="sr">Projects</h2>
       <p class="q">SELECT title, stack FROM projects <i>ORDER BY date DESC;</i></p>
       <div class="cards c4 sub">
-        <article class="card proj" data-case="stock"><img src="/projects/stockmarketview.webp" alt="StockMarketView: an hourly NVIDIA chart with a 20-period moving average, buy and sell markers and engulfing patterns, beside Ask AI explaining the chart" loading="lazy">
+        <article class="card proj" data-case="stock" tabindex="0" aria-label="StockMarketView: show details"><img src="/projects/stockmarketview.webp" alt="StockMarketView: an hourly NVIDIA chart with a 20-period moving average, buy and sell markers and engulfing patterns, beside Ask AI explaining the chart" loading="lazy">
           <div class="pb"><header><h3>StockMarketView<small>Stock charts · v1 2021 · v2 2026</small></h3><span class="num">96<small>mobile score, up from 38</small></span></header>
           <p>Live India and US stock charts with 12 indicators, 9 candlestick patterns, paper trading and an AI chart explainer. My 2021 project, rebuilt with AI.</p>
           <div class="chips"><span>TypeScript</span><span>Cloudflare</span><span>Gemini</span><span>Claude</span></div>
-          <div class="links"><button class="more" type="button">Case study →</button><a href="https://stockmarketview.aishvaryaramesh.workers.dev/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
-        <article class="card proj" data-case="rag"><img src="/projects/hybrid-rag.webp" alt="Hybrid RAG for Enterprise Data: a question answered from MariaDB, ChromaDB and MongoDB, with every statement cited and re-checked" loading="lazy">
+          <div class="links"><a href="https://github.com/AishvaryaRamesh08/StockMarketView-v2" target="_blank" rel="noopener">GitHub ↗</a><a href="https://stockmarketview.aishvaryaramesh.workers.dev/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
+        <article class="card proj" data-case="rag" tabindex="0" aria-label="Hybrid RAG for Enterprise Data: show details"><img src="/projects/hybrid-rag.webp" alt="Hybrid RAG for Enterprise Data: a question answered from MariaDB, ChromaDB and MongoDB, with every statement cited and re-checked" loading="lazy">
           <div class="pb"><header><h3>Hybrid RAG for Enterprise Data<small>Project Gigavolt · Fall 2026 · AWS</small></h3><span class="num">100%<small>of statements traced to a source</small></span></header>
           <p>Ask in plain English; get one answer drawn from SQL records, PDF manuals, sensor telemetry and a supply chain graph, with a source behind every statement.</p>
           <div class="chips"><span>Gemini</span><span>MariaDB</span><span>ChromaDB</span><span>MongoDB</span><span>Neo4j</span><span>AWS</span></div>
-          <div class="links"><button class="more" type="button">Case study →</button><a href="https://aishvaryaramesh08.github.io/hybrid-rag/" target="_blank" rel="noopener">Project site ↗</a></div></div></article>
-        <article class="card proj" data-case="agri"><img src="/projects/agrilife.webp" alt="AgriLife Research-to-Field: a search box over 633 real AgriLife publications, with plain-language summaries and cited answers" loading="lazy">
+          <div class="links"><a href="https://github.com/AishvaryaRamesh08/hybrid-rag" target="_blank" rel="noopener">GitHub ↗</a><a href="https://aishvaryaramesh08.github.io/hybrid-rag/" target="_blank" rel="noopener">Project site ↗</a></div></div></article>
+        <article class="card proj" data-case="agri" tabindex="0" aria-label="AgriLife Research-to-Field: show details"><img src="/projects/agrilife.webp" alt="AgriLife Research-to-Field: a search box over 633 real AgriLife publications, with plain-language summaries and cited answers" loading="lazy">
           <div class="pb"><header><h3>AgriLife Research-to-Field<small>Google Labs Makeathon · Nov 2026</small></h3><span class="num">3rd<small>place</small></span></header>
           <p>Search 600+ real Texas A&amp;M AgriLife publications, with plain-language summaries in English or Spanish, county forecasts and answers that cite their source.</p>
           <div class="chips"><span>Gemini</span><span>React</span><span>TypeScript</span><span>Open-Meteo</span></div>
-          <div class="links"><button class="more" type="button">Case study →</button><a href="https://aishvaryaramesh08.github.io/AgriLife-Project/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
-        <article class="card proj" data-case="flags"><img src="/projects/fun-with-flags.webp" alt="Fun with Flags: Moonpie, a paper cut-out mascot, waving beside the player's title card, the Blitz and Globe buttons, four quiz games and Play online" loading="lazy">
+          <div class="links"><a href="https://github.com/AishvaryaRamesh08/AgriLife-Project" target="_blank" rel="noopener">GitHub ↗</a><a href="https://aishvaryaramesh08.github.io/AgriLife-Project/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
+        <article class="card proj" data-case="flags" tabindex="0" aria-label="Fun with Flags: show details"><img src="/projects/fun-with-flags.webp" alt="Fun with Flags: Moonpie, a paper cut-out mascot, waving beside the player's title card, the Blitz and Globe buttons, four quiz games and Play online" loading="lazy">
           <div class="pb"><header><h3>Fun with Flags<small>Persona-led game · Nov 2026</small></h3><span class="num">12<small>ways to play</small></span></header>
           <p>Learn the world's flags with quizzes, a 3D globe and live online duels, coached by Moonpie, a sarcastic mascot built from a character bible.</p>
           <div class="chips"><span>React</span><span>TypeScript</span><span>three.js</span><span>Cloudflare</span></div>
-          <div class="links"><button class="more" type="button">Case study →</button><a href="https://fun-with-flags.aishvaryaramesh.workers.dev/" target="_blank" rel="noopener">Play ↗</a></div></div></article>
+          <div class="links"><a href="https://github.com/AishvaryaRamesh08/fun-with-flags" target="_blank" rel="noopener">GitHub ↗</a><a href="https://fun-with-flags.aishvaryaramesh.workers.dev/" target="_blank" rel="noopener">Live site ↗</a></div></div></article>
       </div>
     </section>
 
@@ -514,7 +514,7 @@ button.card:hover{border-color:var(--accent)}
         ['Automation','A Python DAG on a 10-minute timer detects new files and database changes, validates and loads them, and re-embeds only what changed. Pooling, caching and index tuning cut median retrieval from 20.4 ms to 6.6 ms.'],
         ['Trust layer','Every statement cites its source, a lookup that finds nothing returns a citable "no record", and a verifier re-checked all 154 cited sources against their database.']],
       flow:['Question','Rule-based router','MariaDB · ChromaDB · MongoDB · Neo4j','Gemini','Verifier','Cited answer'],
-      stack:['Gemini','AWS EC2','MariaDB','ChromaDB','MongoDB','Neo4j','SQL','Python'],links:[['Project site ↗','https://aishvaryaramesh08.github.io/hybrid-rag/'],['GitHub ↗','https://github.com/AishvaryaRamesh08/hybrid-rag']]},
+      stack:['Gemini','AWS EC2','MariaDB','ChromaDB','MongoDB','Neo4j','SQL','Python'],links:[['GitHub ↗','https://github.com/AishvaryaRamesh08/hybrid-rag'],['Project site ↗','https://aishvaryaramesh08.github.io/hybrid-rag/']]},
     agri:{tag:'3rd place · Google Labs Makeathon · Nov 2026',title:'AgriLife Research-to-Field',
       img:'/projects/agrilife.webp',alt:'The home page: search 633 real AgriLife publications, with plain-language summaries and cited answers',
       nums:[['3rd','place, Google Labs Makeathon'],['600+','real AgriLife publications, updated weekly'],['254','Texas counties with a 5-day forecast']],
@@ -522,7 +522,7 @@ button.card:hover{border-color:var(--accent)}
         ['What it does','A searchable library of 600+ real AgriLife fact sheets, news and research records. Each has a plain-language summary in English or Spanish, labelled as a draft until a specialist reviews it. Farmers also get a 5-day forecast for any of Texas’s 254 counties, "what this means for my farm" guides, and a chatbot that answers only from the library and cites its sources.'],
         ['How','Started as a team build at the Google Labs Makeathon with NotebookLM, Opal, Whisk and AI Studio. The live site refreshes its library every Monday from public AgriLife and Texas A&M Libraries sources, and visitors use their own Gemini key, so no key is ever public.']],
       flow:['AgriLife publications','Weekly refresh','Plain-language summary','County + crop','Cited answers · Spanish'],
-      stack:['Gemini','React','TypeScript','Vite','Express','Open-Meteo'],links:[['Live site ↗','https://aishvaryaramesh08.github.io/AgriLife-Project/'],['GitHub ↗','https://github.com/AishvaryaRamesh08/AgriLife-Project']]},
+      stack:['Gemini','React','TypeScript','Vite','Express','Open-Meteo'],links:[['GitHub ↗','https://github.com/AishvaryaRamesh08/AgriLife-Project'],['Live site ↗','https://aishvaryaramesh08.github.io/AgriLife-Project/']]},
     flags:{tag:'Persona-led game · Nov 2026',title:'Fun with Flags: a quiz game with a persona',
       img:'/projects/fun-with-flags.webp',alt:'The home screen: Moonpie beside the player’s title card, the Blitz and Globe buttons, four quiz games and Play online',
       nums:[['12','ways to play, from quizzes to online duels'],['150+','tested lines in Moonpie’s voice'],['14 ms','median round trip in an online room']],
@@ -532,7 +532,7 @@ button.card:hover{border-color:var(--accent)}
         ['The game','12 ways to play: quick quizzes, a typing challenge, flashcards and a review deck, a 3D globe with map games, and real-time online play, from 1v1 duels to rooms of up to 8 friends. Each room runs on a Cloudflare Durable Object that sets the questions, runs the clock and keeps score.'],
         ['Tested like code','55 unit tests cover the game engine and Moonpie’s lines (3,000 random country pairs run through his templates), 45 end-to-end runs play every mode on a phone and a laptop, and 4 multiplayer tests play real games between two browsers.']],
       flow:['Your answer','Context check','Decision tree','Moonpie’s line','Grudge saved'],
-      stack:['React','TypeScript','three.js','globe.gl','Cloudflare Workers','Durable Objects','Capacitor','Playwright'],links:[['Play ↗','https://fun-with-flags.aishvaryaramesh.workers.dev/'],['GitHub ↗','https://github.com/AishvaryaRamesh08/fun-with-flags']]},
+      stack:['React','TypeScript','three.js','globe.gl','Cloudflare Workers','Durable Objects','Capacitor','Playwright'],links:[['GitHub ↗','https://github.com/AishvaryaRamesh08/fun-with-flags'],['Live site ↗','https://fun-with-flags.aishvaryaramesh.workers.dev/']]},
     stock:{tag:'v1 2021 – 22 · v2 2026',title:'StockMarketView: stock analysis, rebuilt with AI',
       img:'/projects/stockmarketview.webp',alt:'StockMarketView v2: an hourly NVIDIA chart with a moving average, paper-trade markers and an engulfing pattern, beside Ask AI explaining the chart',
       nums:[['96','Lighthouse mobile score, up from 38 in v1'],['2.5 s','to load on a phone, down from 40 s'],['0.2 MB','page weight, down from 7.3 MB']],
@@ -541,7 +541,7 @@ button.card:hover{border-color:var(--accent)}
         ['What I decided','AI wrote the code and tests; I set the goals (free, live within 30 seconds, India and the US), chose the features, made the layout calls after using each phase, and approved every release.'],
         ['Why both','The same problem solved twice, 5 years apart, and measured on the same laptop: v2 loads 16× faster on a phone and is 36× lighter.']],
       flow:['Market data','Indicators','Pattern detection','Plain-English summary','Chart'],
-      stack:['TypeScript','Cloudflare Workers','Gemini','Claude','Python','Plotly','Dash','Random Forest'],links:[['Live v2 ↗','https://stockmarketview.aishvaryaramesh.workers.dev/'],['GitHub v2 ↗','https://github.com/AishvaryaRamesh08/StockMarketView-v2'],['GitHub v1 ↗','https://github.com/AishvaryaRamesh08/StockMarketView']]}
+      stack:['TypeScript','Cloudflare Workers','Gemini','Claude','Python','Plotly','Dash','Random Forest'],links:[['GitHub ↗','https://github.com/AishvaryaRamesh08/StockMarketView-v2'],['Live site ↗','https://stockmarketview.aishvaryaramesh.workers.dev/']]}
   };
   var cv=document.getElementById('c'),ctx=cv.getContext('2d'),track=document.getElementById('track');
   var pc=document.getElementById('pc');
@@ -747,7 +747,7 @@ button.card:hover{border-color:var(--accent)}
     sSel=0;sHits.forEach(function(it,i){var li=el('li');li.setAttribute('role','option');li.setAttribute('aria-selected',i===0?'true':'false');
       li.appendChild(el('span',it.t));var em=el('em',SNAME[it.k]);em.style.setProperty('--c',SCOL[it.k]);li.appendChild(em);
       li.addEventListener('click',function(){sGo(it)});sres.appendChild(li)})}
-  function sGo(it){sClose(false);jump(it.k);if(it.c){var b=document.querySelector('[data-case="'+it.c+'"]');setTimeout(function(){openCase(it.c,b.querySelector('.more')||b)},350)}}
+  function sGo(it){sClose(false);jump(it.k);if(it.c){var b=document.querySelector('[data-case="'+it.c+'"]');setTimeout(function(){openCase(it.c,b)},350)}}
   function sOpen(){sOpener=document.getElementById('searchBtn');setMenu(false);srch.hidden=false;sq.value='';sRender();sq.focus()}
   function sClose(refocus){srch.hidden=true;if(refocus!==false&&sOpener&&sOpener.focus)sOpener.focus()}
   document.getElementById('searchBtn').addEventListener('click',sOpen);
@@ -777,7 +777,9 @@ button.card:hover{border-color:var(--accent)}
     modal.hidden=false;document.getElementById('mx').focus();
   }
   function closeCase(){modal.hidden=true;if(opener)opener.focus()}
-  [].forEach.call(document.querySelectorAll('[data-case]'),function(b){b.addEventListener('click',function(e){if(e.target.closest('a'))return;openCase(b.dataset.case,b.querySelector('.more')||b)})});
+  [].forEach.call(document.querySelectorAll('[data-case]'),function(b){
+    b.addEventListener('click',function(e){if(e.target.closest('a'))return;openCase(b.dataset.case,b)});
+    b.addEventListener('keydown',function(e){if(e.target===b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openCase(b.dataset.case,b)}})});
   document.getElementById('mx').addEventListener('click',closeCase);
   modal.addEventListener('click',function(e){if(e.target===modal)closeCase()});
   document.addEventListener('keydown',function(e){
